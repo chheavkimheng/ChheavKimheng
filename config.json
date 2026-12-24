@@ -1,0 +1,24 @@
+{
+  "name": "Chheav Kimheng",
+  "tagline": "Full Stack Developer, always building.",
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kimheng-chheav-278a34296/" },
+    { "label": "Telegram", "url": "https://t.me/chheavkimheng" },
+    { "label": "Email", "url": "mailto:chheavvkimheng@gmail.com" },
+    { "label": "Discord", "url": "https://discordapp.com/users/1359191792490123547" }
+  ],
+  "departures": [
+    { "destination": "Full stack web apps", "status": "Boarding" },
+    { "destination": "Always learning", "status": "On time" },
+    { "destination": "Let's connect", "status": "Now" },
+    { "destination": "My sleep schedule", "status": "Delayed" }
+  ],
+  "lines": [
+    { "name": "Languages", "stations": ["Java", "JavaScript", "Python", "PHP"] },
+    { "name": "Frontend", "stations": ["React", "Redux", "HTML", "CSS"] },
+    { "name": "Backend", "stations": ["Spring Boot", "Node.js", "FastAPI", "Laravel"] },
+    { "name": "DevOps & Data", "stations": ["Docker", "Kubernetes", "AWS", "PostgreSQL"] }
+  ],
+  "next_stops": ["Go"],
+  "hide_languages": []
+}
