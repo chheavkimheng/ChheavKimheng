@@ -3,7 +3,7 @@
 <!-- city:start -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/city-day.svg">
-  <img src="assets/city-night.svg" alt="Chheav Kimheng: a city skyline where every window is a day on GitHub. 5 contributions in the past year. On a 2-day streak right now." width="100%">
+  <img src="assets/city-night.svg" alt="Chheav Kimheng: a city skyline where every window is a day on GitHub. 7 contributions in the past year. On a 2-day streak right now." width="100%">
 </picture>
 
 <p align="center">
