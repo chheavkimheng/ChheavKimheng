@@ -19,32 +19,14 @@
 </picture>
 <!-- city:end -->
 
-## About me
+<img src="assets/about.svg" alt="About me. I&#x27;m a junior full-stack developer studying ICT at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end." width="100%">
 
-I'm a junior full-stack developer studying Information and Communication Technology at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end.
+<img src="assets/route.svg" alt="My route: ICT at AUPP in 2023, e-commerce app in 2024, LockIn app and backend internship in 2026, now a multi-tenant POS" width="100%">
 
-<img src="assets/route.svg" alt="My route from 2023 to now" width="100%">
+<img src="assets/experience.svg" alt="Experience: Backend Development Intern at One More Ltd., May to Aug 2026. Built a fleet tracking service in Kotlin and Spring Boot, with 40+ REST API endpoints on AWS EC2. Built real-time WebSocket pipelines for vehicle positions and alerts, secured with Keycloak. Added Telegram alerts with Khmer support and tested live data against real GPS hardware." width="100%">
 
-## Experience
+<img src="assets/projects.svg" alt="Projects. Multi-tenant POS (In progress): Bilingual English and Khmer point of sale with tenant isolation, safe checkout, USD and KHR stock and audit logs. Built with Laravel, React, TypeScript, PostgreSQL. LockIn workout tracker (Feb to Apr 2026): Screens, navigation and themes, plus API integration for workouts, progress charts, rest timers and reminders. Built with React Native, Expo, TypeScript. Laptop store (Apr 2024): Responsive storefront with a product catalog and an interactive cart. Built with HTML, CSS, JavaScript." width="100%">
 
-**Backend Development Intern, One More Ltd.** (May to Aug 2026)
+<img src="assets/toolbox.svg" alt="Also in my toolbox: Expo, Inertia.js, SQL, HTML and CSS, Maven, JHipster, Postman, scikit-learn, KNN, Naive Bayes, Data analysis" width="100%">
 
-- Built a fleet tracking service in Kotlin and Spring Boot, with 40+ REST API endpoints on AWS EC2.
-- Built real-time WebSocket pipelines for vehicle positions and alerts, secured with Keycloak.
-- Added Telegram alerts with Khmer support and tested live data against real GPS hardware.
-
-## Projects
-
-| Project | What I did | Built with |
-|---|---|---|
-| **Multi-tenant POS** (in progress) | Bilingual English and Khmer point of sale with tenant isolation, safe checkout, USD and KHR stock and audit logs | Laravel, React, TypeScript, PostgreSQL |
-| **LockIn** workout tracker | Screens, navigation and themes, plus API integration for workouts, progress charts, rest timers and reminders | React Native, Expo, TypeScript |
-| **Laptop store** | Responsive storefront with a product catalog and interactive cart | HTML, CSS, JavaScript |
-
-## Also in my toolbox
-
-Expo, Inertia.js, SQL, HTML and CSS, Maven, JHipster, Postman, scikit-learn (KNN, Naive Bayes) and data analysis.
-
-## Say hello
-
-I speak Khmer (native) and English (advanced). If you're building something or hiring a junior developer, send me a message.
+<a href="mailto:chheavkimheng.dev@gmail.com"><img src="assets/hello.svg" alt="Say hello. I speak Khmer (native) and English (advanced). Building something or hiring a junior developer? Send me a message." width="100%"></a>
