@@ -690,6 +690,8 @@ def main():
         f"{line['name']}: {', '.join(line['stations'])}." for line in cfg["lines"])
     parts = [picture("city-night.svg", "city-day.svg",
                      f"{name}: a city skyline where every window is a day on GitHub. {summary(data['total'], st)}")]
+    if (ASSETS / "about-card.svg").exists():
+        parts.append('<img src="assets/about-card.svg" alt="About me. I&#x27;m a junior full-stack developer studying ICT at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end." width="100%">')
     if buttons:
         parts.append('<p align="center">\n' + "\n".join(buttons) + "\n</p>")
     parts.append(f'<img src="assets/departures.svg" alt="{esc(board_alt)}" width="100%">')

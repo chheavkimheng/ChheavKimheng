@@ -1,10 +1,10 @@
-<img src="assets/about.svg" alt="About me. I&#x27;m a junior full-stack developer studying ICT at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end." width="100%">
-
 <!-- city:start -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/city-day.svg">
   <img src="assets/city-night.svg" alt="Chheav Kimheng: a city skyline where every window is a day on GitHub. 7 contributions in the past year. On a 2-day streak right now." width="100%">
 </picture>
+
+<img src="assets/about-card.svg" alt="About me. I&#x27;m a junior full-stack developer studying ICT at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end." width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kimheng-chheav-278a34296/"><img src="assets/link-1.svg" alt="LinkedIn" height="36"></a>
