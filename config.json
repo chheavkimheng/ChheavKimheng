@@ -1,24 +1,87 @@
 {
   "name": "Chheav Kimheng",
-  "tagline": "Full Stack Developer, always building.",
+  "tagline": "Junior Full-Stack Developer in Phnom Penh",
   "links": [
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kimheng-chheav-278a34296/" },
-    { "label": "Telegram", "url": "https://t.me/chheavkimheng" },
-    { "label": "Email", "url": "mailto:chheavvkimheng@gmail.com" },
-    { "label": "Discord", "url": "https://discordapp.com/users/1359191792490123547" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kimheng-chheav-278a34296/"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/chheavkimheng"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:chheavkimheng.dev@gmail.com"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discordapp.com/users/1359191792490123547"
+    }
   ],
   "departures": [
-    { "destination": "Full stack web apps", "status": "Boarding" },
-    { "destination": "Always learning", "status": "On time" },
-    { "destination": "Let's connect", "status": "Now" },
-    { "destination": "My sleep schedule", "status": "Delayed" }
+    {
+      "destination": "Multi-tenant POS app",
+      "status": "Boarding"
+    },
+    {
+      "destination": "ICT degree at AUPP",
+      "status": "On time"
+    },
+    {
+      "destination": "Backend intern at OML",
+      "status": "Arrived"
+    },
+    {
+      "destination": "LockIn workout tracker",
+      "status": "Arrived"
+    },
+    {
+      "destination": "Let's connect",
+      "status": "Now"
+    }
   ],
   "lines": [
-    { "name": "Languages", "stations": ["Java", "JavaScript", "Python", "PHP"] },
-    { "name": "Frontend", "stations": ["React", "Redux", "HTML", "CSS"] },
-    { "name": "Backend", "stations": ["Spring Boot", "Node.js", "FastAPI", "Laravel"] },
-    { "name": "DevOps & Data", "stations": ["Docker", "Kubernetes", "AWS", "PostgreSQL"] }
+    {
+      "name": "Languages",
+      "stations": [
+        "Kotlin",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP"
+      ]
+    },
+    {
+      "name": "Frameworks",
+      "stations": [
+        "Spring Boot",
+        "React",
+        "React Native",
+        "Laravel",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Data & Auth",
+      "stations": [
+        "PostgreSQL",
+        "SQL Server",
+        "Keycloak",
+        "JWT"
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "stations": [
+        "AWS EC2",
+        "Docker",
+        "Kubernetes",
+        "GH Actions",
+        "Git"
+      ]
+    }
   ],
-  "next_stops": ["Go"],
+  "next_stops": [],
   "hide_languages": []
 }

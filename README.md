@@ -18,3 +18,33 @@
   <img src="assets/metro-dark.svg" alt="Tech stack as a metro map. Languages: Java, JavaScript, Python, PHP. Frontend: React, Redux, HTML, CSS. Backend: Spring Boot, Node.js, FastAPI, Laravel. DevOps &amp; Data: Docker, Kubernetes, AWS, PostgreSQL." width="100%">
 </picture>
 <!-- city:end -->
+
+## About me
+
+I'm a junior full-stack developer studying Information and Communication Technology at the American University of Phnom Penh. I build backend services, REST APIs, web apps and cross-platform mobile apps, and I care about shipping features from end to end.
+
+<img src="assets/route.svg" alt="My route from 2023 to now" width="100%">
+
+## Experience
+
+**Backend Development Intern, One More Ltd.** (May to Aug 2026)
+
+- Built a fleet tracking service in Kotlin and Spring Boot, with 40+ REST API endpoints on AWS EC2.
+- Built real-time WebSocket pipelines for vehicle positions and alerts, secured with Keycloak.
+- Added Telegram alerts with Khmer support and tested live data against real GPS hardware.
+
+## Projects
+
+| Project | What I did | Built with |
+|---|---|---|
+| **Multi-tenant POS** (in progress) | Bilingual English and Khmer point of sale with tenant isolation, safe checkout, USD and KHR stock and audit logs | Laravel, React, TypeScript, PostgreSQL |
+| **LockIn** workout tracker | Screens, navigation and themes, plus API integration for workouts, progress charts, rest timers and reminders | React Native, Expo, TypeScript |
+| **Laptop store** | Responsive storefront with a product catalog and interactive cart | HTML, CSS, JavaScript |
+
+## Also in my toolbox
+
+Expo, Inertia.js, SQL, HTML and CSS, Maven, JHipster, Postman, scikit-learn (KNN, Naive Bayes) and data analysis.
+
+## Say hello
+
+I speak Khmer (native) and English (advanced). If you're building something or hiring a junior developer, send me a message.
